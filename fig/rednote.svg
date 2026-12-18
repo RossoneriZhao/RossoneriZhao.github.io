@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="RedNote">
+  <rect x="5" y="9" width="110" height="102" rx="19" fill="none" stroke="#000" stroke-width="10"/>
+  <g fill="#000">
+    <!-- 小 -->
+    <path d="M25 40h7v32q0 8-8 8h-2l-2-7h3q2 0 2-2z
+             M17 49h6q-1 13-4 21h-6q3-10 4-21z
+             M34 49h6q0 11 3 21h-6q-3-9-3-21z"/>
+    <!-- 红 -->
+    <path d="M51 40h7l-6 12h2l2-4h6l-9 16h7l-3 6H46l-1-5 5-7h-5l-1-5z
+             M46 73h12l-3 6H43z
+             M64 43h12v7h-3.5v22H77v7H58l3-7h5V50h-2z"/>
+    <!-- 书 -->
+    <path fill-rule="evenodd" d="M84 40h7v4h1q8 0 8 8v6q6 0 6 8v6q0 8-8 8h-2l-3-7h4q2 0 2-2v-4q0-2-2-2h-6v15h-7V65h-6v-7h6v-7h-5v-7h5z
+             M91 51v7h3v-5q0-2-2-2z"/>
+    <circle cx="104" cy="46" r="3"/>
+  </g>
+</svg>
